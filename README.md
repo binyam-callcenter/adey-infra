@@ -50,7 +50,7 @@ Edit `.env` and replace every placeholder (`CHANGE_ME*`, `REPLACE_WITH_*`, `repl
 
 Special per-service notes:
 - **Documenso (`adey-documenso`)**: Generate `./certs/cert.p12` (or set `NEXT_PRIVATE_SIGNING_LOCAL_FILE_CONTENTS`) as documented in `adey-documenso/README.md`.
-- **Chatwoot (`adey-chatwoot`)**: Ensure `REDIS_URL` password matches `REDIS_PASSWORD`, and verify `FRONTEND_URL` matches your chosen subdomain (`support.adeyapps.com.et` or `chat.adeyapps.com.et`).
+- **Chatwoot (`adey-chatwoot`)**: Ensure `REDIS_URL` password matches `REDIS_PASSWORD`, and verify `FRONTEND_URL` is set to `https://chat.adeyapps.com.et`.
 
 ### 4. DNS Configuration
 Configure all `A` records pointing to `<SERVER_IP>` per [DNS.md](./DNS.md).
